@@ -6,7 +6,7 @@
   <title>作品分享 - 手作木工作品集｜雷恩的木工世界</title>
   <meta name="description" content="每一件，都是從一塊木頭開始的。看看我做過的木作家具與小物。共 27 件手作木工作品：桌櫃家具、臥室、收納層架、廚房、浴室與榫接工藝。">
   <link rel="canonical" href="https://yuming5459-art.github.io/works.html">
-  <meta name="theme-color" content="#232f5a">
+  <meta name="theme-color" content="#FCF9F2">
   <meta name="application-name" content="雷恩的木工世界">
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
@@ -211,9 +211,9 @@
 }
   </script>
 </head>
-<body>
+<body class="wood-catalog-page">
 
-  <div class="announce-bar">手作木器，一刨一鑿的溫度 · 雷恩的木工日常</div>
+  <a class="editorial-skip" href="#main-content">跳到主要內容</a>
 
   <header class="site-header">
     <button class="menu-toggle" type="button" aria-label="展開選單" aria-expanded="false" aria-controls="site-nav">
@@ -237,30 +237,53 @@
     </nav>
   </header>
 
-  <section class="page-hero" style="background-image: url('images/works/cutlery-box/7-hero.webp');">
-    <div class="page-hero-content">
-      <h1>作品分享</h1>
-      <p>每一件，都是從一塊木頭開始的</p>
-    </div>
-  </section>
+  <main id="main-content" class="wood-interior wood-catalog">
+    <header class="wood-page-head">
+      <div><p class="wood-label">木作作品集</p><h1>作品分享</h1></div>
+      <p>我做的木作，大多是從「剛好需要一件」開始。為女兒做床，為實驗室做收納架，也做過一張不用釘子的椅子。你可以先看這三件的故事，或<a class="wood-text-link" href="#all-works">直接依分類找作品</a>。</p>
+    </header>
 
-  <main>
-    <div class="category-strip" role="group" aria-label="作品分類篩選">
-      <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
-      <button type="button" class="chip" data-filter="furniture" aria-pressed="false">桌櫃家具</button>
-      <button type="button" class="chip" data-filter="bedroom" aria-pressed="false">臥室</button>
-      <button type="button" class="chip" data-filter="storage" aria-pressed="false">收納層架</button>
-      <button type="button" class="chip" data-filter="kitchen" aria-pressed="false">廚房餐桌</button>
-      <button type="button" class="chip" data-filter="bathroom" aria-pressed="false">浴室</button>
-      <button type="button" class="chip" data-filter="joinery" aria-pressed="false">榫接工藝</button>
-      <button type="button" class="chip" data-filter="workshop" aria-pressed="false">工作室</button>
+    <section class="catalog-featured" aria-labelledby="catalog-featured">
+      <h2 id="catalog-featured">三件代表作</h2>
+      <div class="wood-cards">
+        <article><a href="works/single-bed.html">
+          <img src="images/works/single-bed/2-640.webp" width="640" height="480" alt="" decoding="async">
+          <div><p class="wood-label">從家裡開始</p><h3>女兒的單人床</h3><p>這是我第一次挑戰做大件家具。用松木條做床底，留縫給床墊透氣，也保留木頭原本的顏色。</p></div>
+        </a></article>
+        <article><a href="works/lab-solvent-rack.html">
+          <img src="images/works/lab-solvent-rack/1-640.webp" width="640" height="480" alt="" decoding="async">
+          <div><p class="wood-label">解決工作上的需求</p><h3>實驗室溶劑架</h3><p>為實驗室做的收納架，讓溶劑瓶有固定的位置，也方便拿取和放回。</p></div>
+        </a></article>
+        <article><a href="works/dovetail-chair.html">
+          <img src="images/works/dovetail-chair/3-640.webp" width="640" height="480" alt="" decoding="async">
+          <div><p class="wood-label">練習一種接合</p><h3>鳩尾榫椅</h3><p>這張椅子沒有用釘子。每一組榫接都反覆試裝、修整，差一點就合不起來。</p></div>
+        </a></article>
+      </div>
+    </section>
+
+    <section id="all-works" class="catalog-all" aria-labelledby="catalog-all-title">
+      <div class="catalog-all-head">
+        <h2 id="catalog-all-title">完整作品集</h2>
+        <p class="catalog-count" role="status" aria-atomic="true">共 27 件作品</p>
+      </div>
+      <p class="catalog-guide">找床架、餐具或工作室的工具，都可以從下面的分類開始。點進作品，就能看原照和製作記錄。</p>
+    <div class="category-strip" hidden role="group" aria-label="作品分類篩選">
+      <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">全部 <span class="chip-count" aria-label="27 件"> 27</span></button>
+      <button type="button" class="chip" data-filter="furniture" aria-pressed="false">桌櫃家具 <span class="chip-count" aria-label="4 件"> 4</span></button>
+      <button type="button" class="chip" data-filter="bedroom" aria-pressed="false">臥室 <span class="chip-count" aria-label="3 件"> 3</span></button>
+      <button type="button" class="chip" data-filter="storage" aria-pressed="false">收納層架 <span class="chip-count" aria-label="5 件"> 5</span></button>
+      <button type="button" class="chip" data-filter="kitchen" aria-pressed="false">廚房餐桌 <span class="chip-count" aria-label="6 件"> 6</span></button>
+      <button type="button" class="chip" data-filter="bathroom" aria-pressed="false">浴室 <span class="chip-count" aria-label="3 件"> 3</span></button>
+      <button type="button" class="chip" data-filter="joinery" aria-pressed="false">榫接工藝 <span class="chip-count" aria-label="4 件"> 4</span></button>
+      <button type="button" class="chip" data-filter="workshop" aria-pressed="false">工作室 <span class="chip-count" aria-label="2 件"> 2</span></button>
     </div>
 
-    <ul class="work-grid">
-      <li data-category="bedroom">
+    <ul class="work-grid" id="catalog-items" aria-label="木工作品">
+      <li data-category="bedroom" data-featured>
         <a class="work-card" href="works/single-bed.html">
-          <img class="work-photo" src="images/works/single-bed/1-640.webp" srcset="images/works/single-bed/1-640.webp 640w, images/works/single-bed/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="女兒的單人床" decoding="async" fetchpriority="high">
+          <img class="work-photo" src="images/works/single-bed/1-640.webp" srcset="images/works/single-bed/1-640.webp 640w, images/works/single-bed/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">臥室</span>
             <span class="work-name">女兒的單人床</span>
             <span class="work-material">松木</span>
           </span>
@@ -268,213 +291,243 @@
       </li>
       <li data-category="bedroom">
         <a class="work-card" href="works/sons-bed-frame.html">
-          <img class="work-photo" src="images/works/sons-bed-frame/6-640.webp" srcset="images/works/sons-bed-frame/6-640.webp 640w, images/works/sons-bed-frame/6.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="兒子的床架" decoding="async" fetchpriority="high">
+          <img class="work-photo" src="images/works/sons-bed-frame/6-640.webp" srcset="images/works/sons-bed-frame/6-640.webp 640w, images/works/sons-bed-frame/6.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">臥室</span>
             <span class="work-name">兒子的床架</span>
           </span>
         </a>
       </li>
       <li data-category="furniture">
         <a class="work-card" href="works/sons-desk.html">
-          <img class="work-photo" src="images/works/sons-desk/1-640.webp" srcset="images/works/sons-desk/1-640.webp 640w, images/works/sons-desk/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="兒子的書桌" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/sons-desk/1-640.webp" srcset="images/works/sons-desk/1-640.webp 640w, images/works/sons-desk/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">桌櫃家具</span>
             <span class="work-name">兒子的書桌</span>
           </span>
         </a>
       </li>
       <li data-category="storage">
         <a class="work-card" href="works/beer-display-rack.html">
-          <img class="work-photo" src="images/works/beer-display-rack/4-640.webp" srcset="images/works/beer-display-rack/4-640.webp 640w, images/works/beer-display-rack/4.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="啤酒展示架" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/beer-display-rack/4-640.webp" srcset="images/works/beer-display-rack/4-640.webp 640w, images/works/beer-display-rack/4.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">收納層架</span>
             <span class="work-name">啤酒展示架</span>
           </span>
         </a>
       </li>
       <li data-category="kitchen">
         <a class="work-card" href="works/wood-trivet.html">
-          <img class="work-photo" src="images/works/wood-trivet/1-640.webp" srcset="images/works/wood-trivet/1-640.webp 640w, images/works/wood-trivet/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="多功能木墊" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/wood-trivet/1-640.webp" srcset="images/works/wood-trivet/1-640.webp 640w, images/works/wood-trivet/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">廚房餐桌</span>
             <span class="work-name">多功能木墊</span>
           </span>
         </a>
       </li>
       <li data-category="furniture">
         <a class="work-card" href="works/daughters-desk.html">
-          <img class="work-photo" src="images/works/daughters-desk/1-640.webp" srcset="images/works/daughters-desk/1-640.webp 640w, images/works/daughters-desk/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="女兒的書桌" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/daughters-desk/1-640.webp" srcset="images/works/daughters-desk/1-640.webp 640w, images/works/daughters-desk/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">桌櫃家具</span>
             <span class="work-name">女兒的書桌</span>
           </span>
         </a>
       </li>
-      <li data-category="storage">
+      <li data-category="storage" data-featured>
         <a class="work-card" href="works/lab-solvent-rack.html">
-          <img class="work-photo" src="images/works/lab-solvent-rack/1-640.webp" srcset="images/works/lab-solvent-rack/1-640.webp 640w, images/works/lab-solvent-rack/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="實驗室溶劑架" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/lab-solvent-rack/1-640.webp" srcset="images/works/lab-solvent-rack/1-640.webp 640w, images/works/lab-solvent-rack/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">收納層架</span>
             <span class="work-name">實驗室溶劑架</span>
           </span>
         </a>
       </li>
       <li data-category="bedroom">
         <a class="work-card" href="works/bedside-table.html">
-          <img class="work-photo" src="images/works/bedside-table/1-640.webp" srcset="images/works/bedside-table/1-640.webp 640w, images/works/bedside-table/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="床頭櫃" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/bedside-table/1-640.webp" srcset="images/works/bedside-table/1-640.webp 640w, images/works/bedside-table/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">臥室</span>
             <span class="work-name">床頭櫃</span>
           </span>
         </a>
       </li>
       <li data-category="kitchen">
         <a class="work-card" href="works/kitchen-cabinet-makeover.html">
-          <img class="work-photo" src="images/works/kitchen-cabinet-makeover/1-640.webp" srcset="images/works/kitchen-cabinet-makeover/1-640.webp 640w, images/works/kitchen-cabinet-makeover/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="廚櫃改造" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/kitchen-cabinet-makeover/1-640.webp" srcset="images/works/kitchen-cabinet-makeover/1-640.webp 640w, images/works/kitchen-cabinet-makeover/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">廚房餐桌</span>
             <span class="work-name">廚櫃改造</span>
           </span>
         </a>
       </li>
       <li data-category="workshop">
         <a class="work-card" href="works/circulation-filter.html">
-          <img class="work-photo" src="images/works/circulation-filter/1-640.webp" srcset="images/works/circulation-filter/1-640.webp 640w, images/works/circulation-filter/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="循環過濾器" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/circulation-filter/1-640.webp" srcset="images/works/circulation-filter/1-640.webp 640w, images/works/circulation-filter/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">工作室</span>
             <span class="work-name">循環過濾器</span>
           </span>
         </a>
       </li>
       <li data-category="storage">
         <a class="work-card" href="works/storage-box.html">
-          <img class="work-photo" src="images/works/storage-box/1-640.webp" srcset="images/works/storage-box/1-640.webp 640w, images/works/storage-box/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="收納箱" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/storage-box/1-640.webp" srcset="images/works/storage-box/1-640.webp 640w, images/works/storage-box/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">收納層架</span>
             <span class="work-name">收納箱</span>
           </span>
         </a>
       </li>
       <li data-category="workshop">
         <a class="work-card" href="works/woodshop.html">
-          <img class="work-photo" src="images/works/woodshop/1-640.webp" srcset="images/works/woodshop/1-640.webp 640w, images/works/woodshop/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="木工室" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/woodshop/1-640.webp" srcset="images/works/woodshop/1-640.webp 640w, images/works/woodshop/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">工作室</span>
             <span class="work-name">木工室</span>
           </span>
         </a>
       </li>
       <li data-category="kitchen">
         <a class="work-card" href="works/cup-rack.html">
-          <img class="work-photo" src="images/works/cup-rack/1-640.webp" srcset="images/works/cup-rack/1-640.webp 640w, images/works/cup-rack/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="杯架" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/cup-rack/1-640.webp" srcset="images/works/cup-rack/1-640.webp 640w, images/works/cup-rack/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">廚房餐桌</span>
             <span class="work-name">杯架</span>
           </span>
         </a>
       </li>
       <li data-category="joinery">
         <a class="work-card" href="works/sample-tray.html">
-          <img class="work-photo" src="images/works/sample-tray/1-640.webp" srcset="images/works/sample-tray/1-640.webp 640w, images/works/sample-tray/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="樣品盤" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/sample-tray/1-640.webp" srcset="images/works/sample-tray/1-640.webp 640w, images/works/sample-tray/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">榫接工藝</span>
             <span class="work-name">樣品盤</span>
           </span>
         </a>
       </li>
       <li data-category="bathroom">
         <a class="work-card" href="works/washstand.html">
-          <img class="work-photo" src="images/works/washstand/1-640.webp" srcset="images/works/washstand/1-640.webp 640w, images/works/washstand/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="洗手台" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/washstand/1-640.webp" srcset="images/works/washstand/1-640.webp 640w, images/works/washstand/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">浴室</span>
             <span class="work-name">洗手台</span>
           </span>
         </a>
       </li>
       <li data-category="bathroom">
         <a class="work-card" href="works/bathroom-tissue-holder.html">
-          <img class="work-photo" src="images/works/bathroom-tissue-holder/1-640.webp" srcset="images/works/bathroom-tissue-holder/1-640.webp 640w, images/works/bathroom-tissue-holder/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="浴室衛生紙架" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/bathroom-tissue-holder/1-640.webp" srcset="images/works/bathroom-tissue-holder/1-640.webp 640w, images/works/bathroom-tissue-holder/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">浴室</span>
             <span class="work-name">浴室衛生紙架</span>
           </span>
         </a>
       </li>
       <li data-category="bathroom">
         <a class="work-card" href="works/toothbrush-holder.html">
-          <img class="work-photo" src="images/works/toothbrush-holder/1-640.webp" srcset="images/works/toothbrush-holder/1-640.webp 640w, images/works/toothbrush-holder/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="牙刷的家" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/toothbrush-holder/1-640.webp" srcset="images/works/toothbrush-holder/1-640.webp 640w, images/works/toothbrush-holder/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">浴室</span>
             <span class="work-name">牙刷的家</span>
           </span>
         </a>
       </li>
       <li data-category="joinery">
         <a class="work-card" href="works/photo-frame.html">
-          <img class="work-photo" src="images/works/photo-frame/1-640.webp" srcset="images/works/photo-frame/1-640.webp 640w, images/works/photo-frame/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="相框" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/photo-frame/1-640.webp" srcset="images/works/photo-frame/1-640.webp 640w, images/works/photo-frame/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">榫接工藝</span>
             <span class="work-name">相框</span>
           </span>
         </a>
       </li>
       <li data-category="furniture">
         <a class="work-card" href="works/shoe-bench.html">
-          <img class="work-photo" src="images/works/shoe-bench/1-640.webp" srcset="images/works/shoe-bench/1-640.webp 640w, images/works/shoe-bench/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="穿鞋矮櫃" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/shoe-bench/1-640.webp" srcset="images/works/shoe-bench/1-640.webp 640w, images/works/shoe-bench/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">桌櫃家具</span>
             <span class="work-name">穿鞋矮櫃</span>
           </span>
         </a>
       </li>
       <li data-category="kitchen">
         <a class="work-card" href="works/cutting-board.html">
-          <img class="work-photo" src="images/works/cutting-board/1-640.webp" srcset="images/works/cutting-board/1-640.webp 640w, images/works/cutting-board/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="超個性砧板" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/cutting-board/1-640.webp" srcset="images/works/cutting-board/1-640.webp 640w, images/works/cutting-board/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">廚房餐桌</span>
             <span class="work-name">超個性砧板</span>
           </span>
         </a>
       </li>
       <li data-category="storage">
         <a class="work-card" href="works/utility-shelf.html">
-          <img class="work-photo" src="images/works/utility-shelf/4-640.webp" srcset="images/works/utility-shelf/4-640.webp 640w, images/works/utility-shelf/4.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="雜物層架" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/utility-shelf/4-640.webp" srcset="images/works/utility-shelf/4-640.webp 640w, images/works/utility-shelf/4.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">收納層架</span>
             <span class="work-name">雜物層架</span>
           </span>
         </a>
       </li>
       <li data-category="storage">
         <a class="work-card" href="works/appliance-shelf.html">
-          <img class="work-photo" src="images/works/appliance-shelf/1-640.webp" srcset="images/works/appliance-shelf/1-640.webp 640w, images/works/appliance-shelf/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="電器層架" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/appliance-shelf/1-640.webp" srcset="images/works/appliance-shelf/1-640.webp 640w, images/works/appliance-shelf/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">收納層架</span>
             <span class="work-name">電器層架</span>
           </span>
         </a>
       </li>
       <li data-category="furniture">
         <a class="work-card" href="works/tv-wall.html">
-          <img class="work-photo" src="images/works/tv-wall/12-640.webp" srcset="images/works/tv-wall/12-640.webp 640w, images/works/tv-wall/12.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="電視牆" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/tv-wall/12-640.webp" srcset="images/works/tv-wall/12-640.webp 640w, images/works/tv-wall/12.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">桌櫃家具</span>
             <span class="work-name">電視牆</span>
           </span>
         </a>
       </li>
       <li data-category="kitchen">
         <a class="work-card" href="works/cutlery-box.html">
-          <img class="work-photo" src="images/works/cutlery-box/7-640.webp" srcset="images/works/cutlery-box/7-640.webp 640w, images/works/cutlery-box/7.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="餐具盒" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/cutlery-box/7-640.webp" srcset="images/works/cutlery-box/7-640.webp 640w, images/works/cutlery-box/7.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">廚房餐桌</span>
             <span class="work-name">餐具盒</span>
           </span>
         </a>
       </li>
       <li data-category="kitchen">
         <a class="work-card" href="works/mug-rack.html">
-          <img class="work-photo" src="images/works/mug-rack/1-640.webp" srcset="images/works/mug-rack/1-640.webp 640w, images/works/mug-rack/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="480" alt="馬克杯架" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/mug-rack/1-640.webp" srcset="images/works/mug-rack/1-640.webp 640w, images/works/mug-rack/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="480" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">廚房餐桌</span>
             <span class="work-name">馬克杯架</span>
           </span>
         </a>
       </li>
       <li data-category="joinery">
         <a class="work-card" href="works/dovetail-box.html">
-          <img class="work-photo" src="images/works/dovetail-box/1-640.webp" srcset="images/works/dovetail-box/1-640.webp 640w, images/works/dovetail-box/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="480" height="640" alt="鳩尾榫木盒" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/dovetail-box/1-640.webp" srcset="images/works/dovetail-box/1-640.webp 640w, images/works/dovetail-box/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="480" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">榫接工藝</span>
             <span class="work-name">鳩尾榫木盒</span>
           </span>
         </a>
       </li>
-      <li data-category="joinery">
+      <li data-category="joinery" data-featured>
         <a class="work-card" href="works/dovetail-chair.html">
-          <img class="work-photo" src="images/works/dovetail-chair/1-640.webp" srcset="images/works/dovetail-chair/1-640.webp 640w, images/works/dovetail-chair/1.webp 1600w" sizes="(max-width: 640px) 50vw, 25vw" width="640" height="640" alt="鳩尾榫椅" decoding="async" loading="lazy">
+          <img class="work-photo" src="images/works/dovetail-chair/1-640.webp" srcset="images/works/dovetail-chair/1-640.webp 640w, images/works/dovetail-chair/1.webp 1600w" sizes="(max-width: 495px) 46vw, (max-width: 840px) 45vw, 31vw" width="640" height="640" alt="" decoding="async" loading="lazy">
           <span class="work-card-info">
+            <span class="work-card-category">榫接工藝</span>
             <span class="work-name">鳩尾榫椅</span>
           </span>
         </a>
       </li>
     </ul>
+      <div class="catalog-more" hidden>
+        <button type="button" class="wood-button" aria-controls="catalog-items">顯示更多作品</button>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
